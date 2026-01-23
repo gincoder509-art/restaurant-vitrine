@@ -3,12 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Restaurant – Site Vitrine</title>
+  <title>Savora Grill & Kitchen | Restaurant Moderne</title>
 
-  <!-- Tailwind CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
 
-  <!-- Custom config -->
   <script>
     tailwind.config = {
       theme: {
@@ -21,31 +19,159 @@
     }
   </script>
 </head>
+
 <body class="bg-gray-50 text-gray-800">
 
-  <!-- HERO -->
-  <section class="bg-white">
-    <div class="max-w-6xl mx-auto px-6 py-16 grid md:grid-cols-2 gap-10 items-center">
-      
-      <div>
-        <h1 class="text-4xl md:text-5xl font-bold mb-6">
-          Commandez vos plats <span class="text-primary">facilement</span>
-        </h1>
-        <p class="text-lg mb-6">
-          Restaurant moderne avec commande rapide via WhatsApp.
-        </p>
-        <a href="#"
-          class="inline-block bg-primary text-white px-6 py-3 rounded-lg text-lg font-semibold hover:bg-green-700 transition">
-          Commander sur WhatsApp
-        </a>
+<!-- HERO -->
+<section class="relative text-white"
+  style="background-image:url('https://images.pexels.com/photos/958545/pexels-photo-958545.jpeg'); background-size:cover; background-position:center;">
+  <div class="absolute inset-0 bg-black/70"></div>
+
+  <div class="relative max-w-6xl mx-auto px-6 py-24 grid md:grid-cols-2 gap-12 items-center">
+    <div>
+      <h1 class="text-4xl md:text-5xl font-bold mb-4">
+        Savora <span class="text-primary">Grill & Kitchen</span>
+      </h1>
+      <p class="text-xl mb-6">
+        Saveurs premium, service rapide.
+      </p>
+      <p class="text-lg mb-8">
+        Commandez facilement via WhatsApp.
+      </p>
+
+      <a href="https://wa.me/50933377934?text=Bonjour%20Savora%20Grill%20%26%20Kitchen%2C%20je%20souhaite%20passer%20une%20commande."
+         target="_blank"
+         class="inline-block bg-primary px-8 py-4 rounded-xl font-semibold text-lg hover:bg-green-700 transition">
+        Commander sur WhatsApp
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CAROUSEL (IMAGES LOCALES) -->
+<section class="py-20 bg-white">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="relative overflow-hidden rounded-2xl shadow-lg">
+
+      <img src="images/food/hero.jpg" class="carousel-item block w-full h-[450px] object-cover" />
+      <img src="images/food/dish1.jpg" class="carousel-item hidden w-full h-[450px] object-cover" />
+      <img src="images/food/dish2.jpg" class="carousel-item hidden w-full h-[450px] object-cover" />
+      <img src="images/food/dish3.jpg" class="carousel-item hidden w-full h-[450px] object-cover" />
+      <img src="images/food/interior.jpg" class="carousel-item hidden w-full h-[450px] object-cover" />
+
+      <button id="prev"
+        class="absolute top-1/2 left-4 -translate-y-1/2 bg-black/70 text-white w-10 h-10 rounded-full">‹</button>
+      <button id="next"
+        class="absolute top-1/2 right-4 -translate-y-1/2 bg-black/70 text-white w-10 h-10 rounded-full">›</button>
+
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section class="py-20">
+  <div class="max-w-6xl mx-auto px-6">
+    <h2 class="text-3xl font-bold mb-12 text-center">
+      Les incontournables de Savora
+    </h2>
+
+    <div class="grid md:grid-cols-3 gap-8">
+
+      <div class="bg-white rounded-xl shadow overflow-hidden">
+        <img src="https://images.pexels.com/photos/1639562/pexels-photo-1639562.jpeg" class="h-48 w-full object-cover">
+        <div class="p-6">
+          <h3 class="font-bold text-xl mb-2">Grill Signature</h3>
+          <p class="text-gray-600">Notre spécialité maison.</p>
+        </div>
       </div>
 
-      <div class="bg-gray-200 rounded-xl h-64 flex items-center justify-center">
-        Image du restaurant
+      <div class="bg-white rounded-xl shadow overflow-hidden">
+        <img src="https://images.pexels.com/photos/70497/pexels-photo-70497.jpeg" class="h-48 w-full object-cover">
+        <div class="p-6">
+          <h3 class="font-bold text-xl mb-2">Fast Gourmet</h3>
+          <p class="text-gray-600">Rapide et raffiné.</p>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-xl shadow overflow-hidden">
+        <img src="https://images.pexels.com/photos/1435907/pexels-photo-1435907.jpeg" class="h-48 w-full object-cover">
+        <div class="p-6">
+          <h3 class="font-bold text-xl mb-2">Classique Savora</h3>
+          <p class="text-gray-600">Goût authentique.</p>
+        </div>
       </div>
 
     </div>
-  </section>
+  </div>
+</section>
+
+<!-- GALERIE (IMAGES LOCALES) -->
+<section class="py-20 bg-gray-100">
+  <div class="max-w-6xl mx-auto px-6">
+    <h2 class="text-3xl font-bold mb-12 text-center">Galerie Savora</h2>
+
+    <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+      <img src="images/food/dish1.jpg" class="h-56 w-full object-cover rounded-xl hover:scale-110 transition">
+      <img src="images/food/dish2.jpg" class="h-56 w-full object-cover rounded-xl hover:scale-110 transition">
+      <img src="images/food/dish3.jpg" class="h-56 w-full object-cover rounded-xl hover:scale-110 transition">
+      <img src="images/food/dish4.jpg" class="h-56 w-full object-cover rounded-xl hover:scale-110 transition">
+      <img src="images/food/dish5.jpg" class="h-56 w-full object-cover rounded-xl hover:scale-110 transition">
+      <img src="images/food/interior1.jpg" class="h-56 w-full object-cover rounded-xl hover:scale-110 transition">
+      <img src="images/food/interior2.jpg" class="h-56 w-full object-cover rounded-xl hover:scale-110 transition">
+    </div>
+  </div>
+</section>
+
+<!-- CTA + QR -->
+<section class="bg-primary text-white py-20 text-center">
+  <h2 class="text-3xl font-bold mb-6">
+    Commandez via WhatsApp
+  </h2>
+  <p class="mb-8 text-lg">
+    Scannez le QR code ou cliquez sur le bouton.
+  </p>
+
+  <!-- QR Code automatique -->
+  <img
+    src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://wa.me/50933377934?text=Bonjour%20Savora%20Grill%20%26%20Kitchen%2C%20je%20souhaite%20passer%20une%20commande."
+    alt="QR Code WhatsApp Savora"
+    class="mx-auto mb-8 bg-white p-4 rounded-xl">
+
+  <a href="https://wa.me/50933377934?text=Bonjour%20Savora%20Grill%20%26%20Kitchen%2C%20je%20souhaite%20passer%20une%20commande."
+     target="_blank"
+     class="inline-block bg-white text-primary px-8 py-4 rounded-xl font-bold text-lg hover:bg-gray-100 transition">
+    Ouvrir WhatsApp
+  </a>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-gray-900 text-gray-400 py-6 text-center">
+  © 2026 Savora Grill & Kitchen – WhatsApp : +509 33 37 79 34
+</footer>
+
+<!-- SCRIPT CAROUSEL -->
+<script>
+  const items = document.querySelectorAll('.carousel-item')
+  let current = 0
+
+  document.getElementById('next').onclick = () => {
+    items[current].classList.add('hidden')
+    current = (current + 1) % items.length
+    items[current].classList.remove('hidden')
+  }
+
+  document.getElementById('prev').onclick = () => {
+    items[current].classList.add('hidden')
+    current = (current - 1 + items.length) % items.length
+    items[current].classList.remove('hidden')
+  }
+
+  setInterval(() => {
+    items[current].classList.add('hidden')
+    current = (current + 1) % items.length
+    items[current].classList.remove('hidden')
+  }, 4000)
+</script>
 
 </body>
 </html>
